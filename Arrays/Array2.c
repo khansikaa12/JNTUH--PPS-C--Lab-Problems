@@ -30,7 +30,7 @@
         
         sum = sum + arr[i];
     }
-    avg = (float)sum/num;
+    avg = (float)sum/num; // Casts sum to float so decimals aren't dropped
     printf("The Max element in the array is : %d, and its in the position %d\n",max,max_pos);
     printf("The Min element in the array is : %d, and its in the position %d\n",min,min_pos);
     printf("The Average is : %.2f", avg); //only takes in till 2 decimal points.
