@@ -1,3 +1,4 @@
+//Write a program that shows the binary equivalent of a given positive number between 0 to 255.
 #include<stdio.h>
 int main()
 {
