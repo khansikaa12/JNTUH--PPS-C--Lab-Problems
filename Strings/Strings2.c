@@ -4,20 +4,23 @@
 int main()
 {
     char str[20];
-    int i,j,flag=0;
+    int i=0,flag=0;
     printf("Enter a String : ");
     scanf("%19s",str);
-    int len=strlen(str);
-    for(i=0;i<len;i++)
-    {
-        for(j=len-1-i;j>=len-1-i;j--)
+    int len=strlen(str)-1;
+    int j=len;
+    while((i!=len/2)&&(j!=len/2))
         {
-            if(str[i]!=str[j])
+            if(str[i]==str[j])
+            {
+                i++,j--;
+            }
+            else
             {
                 flag = 1;
+                break;
             }
         }
-    }
     if(flag==0)
     {
         printf("This is A Palindrome");
@@ -27,5 +30,4 @@ int main()
         printf("This is not a palindrome");
     }
     return 0;
-
 }
