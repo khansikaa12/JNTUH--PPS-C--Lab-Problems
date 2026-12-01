@@ -2,7 +2,7 @@
 void bubble_sort(int list[],int n)
 {
     int n,i,pass=0,hold,switched=false;
-    for(i=0;i,n-pass-1&&switched=false;i++)
+    for(i=0;i<n-pass-1&&switched=false;i++)
     {
         pass++ //would increment with ever iteration and will shrink the size of the loop
         switched=true;
