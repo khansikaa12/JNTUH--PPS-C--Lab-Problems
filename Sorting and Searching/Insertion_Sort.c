@@ -17,22 +17,23 @@ int main()
 }
 void insert_sort(int list[],int n)
 {
-    int temp,i,j;
-    for(i=1;i<n;i++)
-        {
-            for(j=0;j<i;j++)
-                {
-                    if(list[i]<list[j])
-                    {
-                         temp=list[i];
-                         list[i]=list[j];
-                         list[j]=temp;
-                    }
-                }
-        }
-     printf("Sorted list in ascending order : \n");
-    for(i=0;i<n;i++)
+    int key, i, j;
+    for (i = 1; i < n; i++)
     {
-        printf("%d ",list[i]);
+        key = list[i];
+        j = i - 1;
+
+        while (j >= 0 && list[j] > key)
+        {
+            list[j + 1] = list[j];
+            j--;
+        }
+        list[j + 1] = key;
+    }
+
+    printf("Sorted list in ascending order : \n");
+    for (i = 0; i < n; i++)
+    {
+        printf("%d ", list[i]);
     }
 }
