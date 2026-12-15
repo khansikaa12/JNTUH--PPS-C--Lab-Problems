@@ -4,7 +4,7 @@
 
 int main() 
 {
-    int num, rows;
+    int num, rows, i;
 
     printf("Enter a number: ");
     scanf("%d", &num);
