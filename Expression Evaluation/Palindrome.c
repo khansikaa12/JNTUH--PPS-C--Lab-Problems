@@ -6,7 +6,7 @@ int main()
     printf("Enter a number : ");
     scanf("%d",&num);
     originalnum = num;
-    while(num>=1)
+    while(num>1)
         {
             r = num%10;
             num = num/10;
