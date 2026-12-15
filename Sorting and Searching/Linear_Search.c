@@ -1,6 +1,6 @@
 //Write a C program that uses non-recursive function to search for a Key value in a given list of integers using linear search method.
 #include<stdio.h>
-void linear_search(int list[],int n,int key);
+int linear_search(int list[],int n,int key);
 int main()
 {
     int i,n,key;
@@ -17,28 +17,18 @@ int main()
     linear_search(list,n,key);
     return 0;
 }
-void linear_search(int list[],int n,int key)
+int linear_search(int list[],int n,int key)
 {
-    int i,flag = 1,pos;
+    int i,pos;
      for(i=0;i<n;i++)
     {
         if(list[i]==key)
         {
-            flag=0;
             pos = i+1;
-            break;
-        }
-        else
-        {
-            continue;
+            printf("Element found at position %d!!",pos);
+            return 0;
         }
     }
-    if(flag==1)
-    {
-        printf("Element not found :(");
-    }
-    else
-    {
-        printf("Element found at position %d!!",pos);
-    }
+    printf("Element not found :(");
+    return 0;
 }
